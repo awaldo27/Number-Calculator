@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    margin: 0 auto;
+    width: 500px;
+    border: 3px dashed red;
+    padding: 0 2em 1em;
+}
+
+h2{
+    color: blue;
+}
+
+div {
+    margin-bottom: 1em;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: inline-block;
+    width: 11em;
+}
+
+input, button {
+    margin-left: 1em;
+    margin-right: 0.5em;
+}
+
+.buttons {
+    display: inline-block;
+    width: 11em;
+    text-align: right;
+}
+
+.error-message {
+    color: black;
+    margin-top: 10px;
+    display: none;
+}
